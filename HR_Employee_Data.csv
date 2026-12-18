@@ -1,0 +1,1001 @@
+EmployeeID,Age,Gender,Department,JobRole,HireDate,ExitDate,Attrition,JobSatisfaction,PerformanceRating,MonthlyIncome,YearsAtCompany
+1,42,Male,Sales,Sales Manager,2022-06-23,,No,4,4,64700,4.4
+2,48,Male,Marketing,Marketing Executive,2023-11-28,,No,3,4,44000,3.0
+3,49,Female,IT,Data Analyst,2026-07-07,,No,4,4,60700,0.4
+4,46,Male,Marketing,Marketing Executive,2022-05-16,,No,3,4,42500,4.5
+5,54,Male,Operations,Operations Executive,2022-07-28,,No,1,2,57200,4.3
+6,41,Female,IT,IT Support,2022-02-24,,No,4,3,57900,4.8
+7,33,Male,IT,Developer,2023-10-18,,No,2,3,54900,3.1
+8,33,Male,Sales,Sales Manager,2023-04-20,,No,3,4,53500,3.6
+9,41,Male,HR,HR Executive,2023-05-08,,No,3,1,40800,3.6
+10,36,Male,IT,IT Support,2019-11-20,2021-02-27,Yes,3,3,68000,7.0
+11,52,Female,Marketing,Marketing Executive,2022-10-20,,No,2,5,55400,4.1
+12,39,Male,Operations,Operations Executive,2019-09-27,,No,4,4,45300,7.2
+13,44,Male,IT,Developer,2023-12-30,,No,4,2,50800,2.9
+14,25,Female,Sales,Sales Manager,2019-01-16,,No,4,3,56600,7.9
+15,56,Male,HR,HR Manager,2025-04-02,,No,2,3,54700,1.7
+16,24,Male,Operations,Operations Executive,2025-11-02,,No,1,4,57200,1.1
+17,48,Male,Sales,Sales Executive,2020-01-21,2023-03-28,Yes,2,2,40200,6.9
+18,23,Male,IT,Developer,2023-10-17,,No,3,3,50800,3.1
+19,47,Male,Operations,Logistics Coordinator,2021-04-09,,No,2,3,32300,5.6
+20,40,Male,Sales,Sales Executive,2022-05-22,2023-08-14,Yes,3,1,56800,4.5
+21,36,Female,Finance,Accountant,2020-05-04,,No,2,4,55500,6.6
+22,37,Male,Operations,Operations Executive,2019-08-17,,No,1,3,56700,7.3
+23,30,Male,Sales,Sales Executive,2026-05-26,,No,1,3,45100,0.5
+24,38,Male,IT,IT Support,2024-08-18,,No,1,5,58500,2.3
+25,53,Female,Operations,Logistics Coordinator,2024-11-10,,No,3,3,49700,2.1
+26,34,Female,Sales,Sales Executive,2022-01-02,,No,1,4,43100,4.9
+27,59,Male,IT,Developer,2025-07-22,,No,4,2,50200,1.4
+28,54,Female,Marketing,Marketing Executive,2020-11-14,,No,3,3,42100,6.0
+29,34,Female,Finance,Accountant,2026-03-10,,No,3,3,62800,0.7
+30,57,Female,IT,Data Analyst,2024-01-14,2026-12-01,Yes,1,3,47000,2.9
+31,49,Male,Sales,Sales Manager,2019-01-24,,No,4,2,35900,7.9
+32,44,Female,IT,Developer,2024-05-29,,No,3,3,56100,2.5
+33,47,Female,IT,IT Support,2019-08-27,,No,4,3,68500,7.3
+34,41,Male,IT,Developer,2022-11-01,,No,2,3,49800,4.1
+35,37,Female,IT,IT Support,2019-03-01,2022-03-20,Yes,4,3,43000,7.8
+36,23,Female,Operations,Logistics Coordinator,2021-07-12,,No,1,4,65200,5.4
+37,22,Female,Marketing,Marketing Executive,2021-06-25,,No,3,4,58500,5.4
+38,51,Male,HR,HR Executive,2019-06-09,2020-09-12,Yes,2,3,66000,7.5
+39,59,Male,Finance,Accountant,2021-08-10,,No,4,4,48400,5.3
+40,35,Male,HR,HR Manager,2021-05-22,,No,3,4,68600,5.5
+41,31,Female,IT,Developer,2021-11-29,,No,3,5,53500,5.0
+42,39,Male,IT,IT Support,2020-07-20,2024-03-25,Yes,2,4,69900,6.4
+43,48,Male,Finance,Accountant,2025-10-21,,No,4,3,58200,1.1
+44,25,Male,IT,IT Support,2026-05-02,,No,3,5,58100,0.6
+45,55,Female,IT,Developer,2023-04-12,,No,4,4,58400,3.6
+46,33,Female,Marketing,Marketing Executive,2026-03-04,2026-12-01,Yes,1,4,43500,0.7
+47,43,Female,IT,Data Analyst,2019-10-30,,No,4,3,37000,7.1
+48,26,Male,Operations,Logistics Coordinator,2021-08-15,,No,3,3,77100,5.3
+49,41,Female,Sales,Sales Manager,2019-08-05,,No,3,3,54100,7.3
+50,40,Male,Marketing,Content Specialist,2022-05-28,,No,3,3,66200,4.5
+51,54,Male,IT,IT Support,2021-03-27,,No,4,3,54500,5.7
+52,59,Male,IT,Data Analyst,2023-04-03,,No,4,3,49500,3.7
+53,43,Female,Finance,Finance Analyst,2022-12-08,2025-02-23,Yes,2,4,67200,4.0
+54,37,Female,IT,Data Analyst,2022-06-04,,No,3,1,64400,4.5
+55,36,Male,IT,Developer,2026-02-28,,No,4,3,40600,0.8
+56,30,Female,Sales,Sales Executive,2019-10-31,,No,3,3,55100,7.1
+57,52,Male,Sales,Sales Executive,2020-12-11,2022-03-09,Yes,3,2,44400,6.0
+58,44,Female,Marketing,Marketing Executive,2021-04-17,2024-06-14,Yes,3,2,55400,5.6
+59,51,Female,IT,IT Support,2020-08-08,,No,4,4,69500,6.3
+60,24,Male,Marketing,Content Specialist,2022-07-14,2024-10-07,Yes,2,4,39500,4.4
+61,54,Female,Operations,Logistics Coordinator,2026-03-22,,No,4,5,54400,0.7
+62,39,Male,Marketing,Content Specialist,2025-04-21,,No,2,3,64600,1.6
+63,25,Female,Sales,Sales Manager,2020-11-06,,No,3,3,71300,6.1
+64,39,Male,HR,HR Manager,2024-12-20,,No,3,3,50800,1.9
+65,31,Female,Finance,Accountant,2024-12-27,,No,3,3,49900,1.9
+66,58,Female,Sales,Sales Executive,2021-12-10,2022-12-10,Yes,2,2,72200,5.0
+67,37,Male,Operations,Logistics Coordinator,2021-12-08,,No,2,3,64900,5.0
+68,53,Female,Operations,Operations Executive,2019-10-02,2022-11-04,Yes,3,2,59200,7.2
+69,35,Male,Operations,Logistics Coordinator,2023-08-01,,No,1,3,66700,3.3
+70,37,Female,IT,Developer,2022-03-02,2024-11-26,Yes,1,4,58900,4.8
+71,51,Female,Operations,Logistics Coordinator,2019-01-28,,No,2,4,53000,7.8
+72,48,Male,Sales,Sales Manager,2025-02-15,,No,4,3,38300,1.8
+73,38,Male,HR,HR Executive,2024-05-22,,No,3,3,88500,2.5
+74,32,Female,IT,IT Support,2020-06-12,,No,4,1,31300,6.5
+75,33,Female,Marketing,Marketing Executive,2025-06-21,,No,4,5,40400,1.4
+76,36,Female,IT,IT Support,2026-03-10,,No,3,4,67200,0.7
+77,23,Male,Sales,Sales Manager,2024-03-24,,No,4,4,50200,2.7
+78,28,Male,IT,Data Analyst,2023-12-28,,No,4,5,65700,2.9
+79,25,Male,HR,HR Manager,2021-08-23,,No,3,3,32300,5.3
+80,28,Male,HR,HR Manager,2019-10-22,,No,3,3,48500,7.1
+81,46,Male,Sales,Sales Manager,2023-10-21,,No,4,1,42100,3.1
+82,28,Female,IT,Developer,2024-02-11,,No,2,4,65700,2.8
+83,56,Male,IT,Developer,2024-08-04,,No,3,4,65000,2.3
+84,39,Female,Marketing,Content Specialist,2022-03-31,2025-04-22,Yes,3,2,60300,4.7
+85,47,Female,Marketing,Content Specialist,2023-09-19,,No,1,2,64000,3.2
+86,40,Female,IT,IT Support,2021-12-23,,No,1,3,47600,4.9
+87,44,Male,IT,IT Support,2025-08-23,2026-12-01,Yes,1,4,58400,1.3
+88,48,Female,Marketing,Marketing Executive,2024-05-26,,No,2,4,47700,2.5
+89,49,Male,Operations,Operations Executive,2023-07-08,,No,1,3,41500,3.4
+90,23,Female,Marketing,Content Specialist,2024-05-23,,No,4,3,52400,2.5
+91,46,Female,Operations,Logistics Coordinator,2024-07-31,,No,2,4,61600,2.3
+92,58,Male,Operations,Logistics Coordinator,2025-05-25,,No,3,2,49500,1.5
+93,38,Female,Sales,Sales Manager,2025-04-10,,No,4,4,35100,1.6
+94,30,Male,Operations,Logistics Coordinator,2019-06-14,,No,3,2,44100,7.5
+95,24,Male,HR,HR Executive,2020-02-13,,No,4,3,47300,6.8
+96,42,Female,IT,Data Analyst,2025-09-23,,No,3,4,75900,1.2
+97,46,Female,Marketing,Content Specialist,2025-12-23,,No,4,3,54000,0.9
+98,29,Female,Marketing,Marketing Executive,2025-11-22,,No,4,4,53600,1.0
+99,40,Male,Sales,Sales Executive,2020-09-21,2024-09-27,Yes,1,4,70700,6.2
+100,44,Female,Finance,Finance Analyst,2023-03-10,,No,2,1,45100,3.7
+101,37,Female,Sales,Sales Executive,2022-02-16,,No,3,3,71000,4.8
+102,43,Female,IT,Developer,2021-02-21,,No,4,4,56800,5.8
+103,26,Male,Operations,Logistics Coordinator,2021-03-05,2024-06-15,Yes,1,4,45100,5.7
+104,37,Male,IT,Developer,2021-08-31,,No,3,5,87900,5.3
+105,56,Female,Finance,Accountant,2021-06-04,,No,1,3,66400,5.5
+106,44,Female,Marketing,Content Specialist,2019-12-15,,No,4,3,54700,7.0
+107,32,Female,Operations,Logistics Coordinator,2026-02-26,,No,2,3,43700,0.8
+108,38,Female,Marketing,Content Specialist,2022-11-09,,No,3,5,45000,4.1
+109,46,Male,Sales,Sales Executive,2023-03-16,,No,1,4,47200,3.7
+110,36,Male,IT,Developer,2026-06-30,,No,4,4,59500,0.4
+111,41,Male,IT,Data Analyst,2021-12-25,,No,1,4,31600,4.9
+112,54,Male,Sales,Sales Manager,2026-05-20,2026-12-01,Yes,2,3,54800,0.5
+113,24,Female,IT,IT Support,2025-10-09,,No,1,4,52000,1.1
+114,46,Male,Finance,Finance Analyst,2020-09-03,,No,1,3,52000,6.2
+115,27,Female,Operations,Operations Executive,2020-08-24,,No,3,4,56200,6.3
+116,46,Male,Operations,Logistics Coordinator,2020-08-09,,No,2,3,72300,6.3
+117,29,Male,Sales,Sales Manager,2022-01-17,2023-10-09,Yes,3,3,47000,4.9
+118,32,Male,Sales,Sales Manager,2022-01-25,,No,3,4,39600,4.9
+119,29,Male,Finance,Finance Analyst,2021-08-23,,No,3,1,32100,5.3
+120,38,Female,Sales,Sales Manager,2025-04-27,,No,3,3,56900,1.6
+121,35,Male,Sales,Sales Executive,2025-11-19,,No,4,2,58200,1.0
+122,53,Male,Finance,Accountant,2023-04-10,,No,4,4,41000,3.6
+123,59,Female,Sales,Sales Executive,2020-05-20,,No,2,4,37300,6.5
+124,45,Female,Marketing,Marketing Executive,2022-02-13,,No,4,4,50800,4.8
+125,56,Male,Operations,Operations Executive,2022-01-31,,No,3,3,56800,4.8
+126,41,Female,Sales,Sales Executive,2022-11-09,,No,1,4,76600,4.1
+127,47,Male,IT,IT Support,2019-01-26,,No,3,3,36700,7.9
+128,36,Male,Marketing,Marketing Executive,2019-03-15,2019-11-08,Yes,2,3,55400,7.7
+129,51,Male,Operations,Operations Executive,2022-08-10,,No,4,3,58200,4.3
+130,32,Female,HR,HR Manager,2021-03-05,,No,3,1,41900,5.7
+131,54,Female,Sales,Sales Executive,2025-10-12,,No,4,4,68500,1.1
+132,28,Female,Operations,Logistics Coordinator,2025-06-25,2026-12-01,Yes,4,3,56400,1.4
+133,53,Female,Operations,Logistics Coordinator,2021-01-28,,No,3,5,54600,5.8
+134,24,Female,Sales,Sales Executive,2020-07-29,,No,2,3,67000,6.3
+135,37,Female,IT,Developer,2025-12-24,,No,3,4,55100,0.9
+136,27,Female,Marketing,Content Specialist,2021-02-16,,No,3,4,45300,5.8
+137,41,Male,Operations,Logistics Coordinator,2022-08-10,,No,3,3,63000,4.3
+138,51,Male,Sales,Sales Manager,2022-07-20,,No,3,3,52400,4.4
+139,25,Female,Finance,Accountant,2022-07-25,,No,3,4,41700,4.4
+140,55,Female,Operations,Operations Executive,2026-02-28,,No,2,3,60500,0.8
+141,56,Female,IT,Data Analyst,2020-08-04,,No,4,3,57500,6.3
+142,32,Male,Sales,Sales Manager,2020-02-16,,No,3,2,47300,6.8
+143,58,Female,Sales,Sales Manager,2023-02-19,,No,4,5,55000,3.8
+144,58,Male,HR,HR Manager,2025-09-03,,No,3,1,65900,1.2
+145,38,Female,Operations,Logistics Coordinator,2021-11-03,,No,3,4,46200,5.1
+146,55,Male,Sales,Sales Executive,2022-03-01,,No,1,3,40300,4.8
+147,46,Male,Sales,Sales Manager,2026-01-13,,No,3,5,28700,0.9
+148,40,Female,IT,IT Support,2024-12-26,,No,3,4,59300,1.9
+149,45,Male,Sales,Sales Manager,2023-11-02,2025-11-15,Yes,2,3,54100,3.1
+150,22,Female,Sales,Sales Executive,2025-11-08,2026-12-01,Yes,2,4,52900,1.1
+151,57,Female,Sales,Sales Executive,2026-07-11,,No,3,3,41400,0.4
+152,53,Female,IT,Developer,2023-02-25,,No,4,4,74500,3.8
+153,41,Female,Marketing,Marketing Executive,2019-09-16,,No,4,5,82900,7.2
+154,40,Female,IT,Data Analyst,2019-04-03,,No,4,4,50400,7.7
+155,53,Male,Sales,Sales Executive,2025-01-01,,No,3,4,43000,1.9
+156,31,Male,IT,Developer,2023-04-16,,No,4,3,52200,3.6
+157,51,Male,Finance,Finance Analyst,2022-10-02,2025-07-09,Yes,1,4,44000,4.2
+158,32,Female,Operations,Operations Executive,2025-10-18,,No,2,3,61500,1.1
+159,59,Female,Operations,Operations Executive,2026-05-20,,No,3,3,60600,0.5
+160,44,Female,Sales,Sales Executive,2025-05-11,,No,4,4,46500,1.6
+161,42,Female,Sales,Sales Executive,2024-11-16,,No,3,3,65500,2.0
+162,49,Male,Operations,Operations Executive,2019-08-04,,No,4,4,40300,7.3
+163,43,Male,Operations,Logistics Coordinator,2023-08-15,,No,4,2,44300,3.3
+164,40,Female,IT,IT Support,2024-08-13,,No,4,2,45800,2.3
+165,47,Male,Marketing,Marketing Executive,2024-05-21,,No,4,5,75400,2.5
+166,54,Male,Operations,Operations Executive,2020-12-26,,No,2,5,66700,5.9
+167,49,Female,Finance,Accountant,2020-11-29,,No,3,2,45100,6.0
+168,33,Male,Operations,Logistics Coordinator,2024-05-23,2025-08-10,Yes,1,3,42100,2.5
+169,51,Male,Sales,Sales Executive,2021-06-01,,No,4,2,50200,5.5
+170,25,Female,HR,HR Manager,2023-08-09,,No,2,3,53300,3.3
+171,33,Female,HR,HR Manager,2026-06-30,2026-12-01,Yes,2,2,22300,0.4
+172,39,Male,Sales,Sales Manager,2022-11-06,,No,3,3,60200,4.1
+173,31,Male,Operations,Logistics Coordinator,2020-05-20,,No,3,4,57500,6.5
+174,55,Male,Sales,Sales Executive,2019-02-11,,No,3,4,74200,7.8
+175,59,Male,Marketing,Marketing Executive,2021-03-24,,No,3,2,45300,5.7
+176,55,Male,Sales,Sales Manager,2019-11-04,,No,4,4,64300,7.1
+177,27,Female,IT,Data Analyst,2022-08-07,2026-02-26,Yes,2,2,67700,4.3
+178,52,Female,IT,Data Analyst,2021-10-15,,No,3,3,47400,5.1
+179,34,Female,Sales,Sales Manager,2025-08-04,,No,3,5,58200,1.3
+180,42,Male,IT,Data Analyst,2024-01-17,,No,2,5,55500,2.9
+181,29,Male,IT,Developer,2019-12-22,,No,3,4,37200,6.9
+182,47,Female,HR,HR Executive,2026-02-01,,No,2,3,42200,0.8
+183,40,Male,Marketing,Marketing Executive,2024-10-27,,No,3,3,63300,2.1
+184,37,Female,Sales,Sales Manager,2025-06-30,,No,2,2,68400,1.4
+185,26,Male,Sales,Sales Manager,2020-12-12,,No,2,3,47500,6.0
+186,49,Male,IT,Data Analyst,2019-02-26,,No,4,1,57200,7.8
+187,52,Female,IT,IT Support,2021-06-12,,No,4,3,56300,5.5
+188,43,Female,Sales,Sales Executive,2020-01-20,,No,4,5,56800,6.9
+189,38,Male,Operations,Operations Executive,2022-12-04,,No,4,3,49200,4.0
+190,31,Female,Operations,Operations Executive,2019-03-08,,No,3,4,44200,7.7
+191,22,Female,Sales,Sales Manager,2022-05-18,2023-10-10,Yes,4,3,40200,4.5
+192,51,Male,IT,Developer,2021-09-15,,No,4,4,37000,5.2
+193,39,Female,Sales,Sales Executive,2020-08-27,,No,2,3,29900,6.3
+194,32,Male,IT,IT Support,2021-03-04,,No,4,3,79200,5.7
+195,39,Male,HR,HR Manager,2025-09-24,,No,2,4,60200,1.2
+196,48,Male,IT,IT Support,2019-04-14,,No,2,2,57500,7.6
+197,30,Female,Operations,Operations Executive,2021-05-25,,No,3,4,70200,5.5
+198,26,Female,IT,IT Support,2024-01-21,,No,3,4,35600,2.9
+199,25,Female,Finance,Finance Analyst,2024-03-13,,No,3,2,38400,2.7
+200,45,Female,Finance,Finance Analyst,2021-03-29,,No,4,2,34300,5.7
+201,47,Female,Marketing,Marketing Executive,2026-03-05,,No,3,5,57000,0.7
+202,33,Female,Sales,Sales Manager,2023-12-14,,No,3,3,54000,3.0
+203,32,Male,Marketing,Marketing Executive,2024-08-09,,No,4,2,26500,2.3
+204,28,Male,Operations,Logistics Coordinator,2024-01-21,,No,3,4,54000,2.9
+205,22,Female,Finance,Accountant,2024-12-16,,No,2,4,69100,2.0
+206,43,Male,HR,HR Executive,2021-05-06,,No,4,4,50400,5.6
+207,36,Male,Marketing,Marketing Executive,2019-05-25,,No,4,4,56600,7.5
+208,40,Female,Marketing,Content Specialist,2024-04-04,,No,4,3,45500,2.7
+209,22,Male,Finance,Accountant,2020-07-28,,No,2,4,52500,6.3
+210,31,Male,Sales,Sales Executive,2024-12-22,,No,2,3,52700,1.9
+211,22,Male,Operations,Logistics Coordinator,2022-06-27,,No,3,5,69600,4.4
+212,50,Female,Operations,Logistics Coordinator,2021-12-08,,No,1,3,44800,5.0
+213,33,Male,IT,IT Support,2025-10-30,,No,3,3,59000,1.1
+214,59,Male,Finance,Accountant,2024-11-19,,No,3,5,55200,2.0
+215,28,Female,Sales,Sales Executive,2019-02-12,,No,4,4,47500,7.8
+216,50,Male,Operations,Logistics Coordinator,2023-05-15,,No,3,3,43600,3.6
+217,34,Female,Operations,Logistics Coordinator,2023-10-22,,No,2,3,78200,3.1
+218,58,Female,Finance,Finance Analyst,2019-12-18,2020-06-21,Yes,1,3,43600,7.0
+219,35,Female,Marketing,Marketing Executive,2025-05-31,,No,4,4,65100,1.5
+220,29,Male,Sales,Sales Manager,2025-05-18,2026-12-01,Yes,1,4,49700,1.5
+221,28,Male,HR,HR Manager,2022-04-02,,No,3,3,43800,4.7
+222,25,Female,Sales,Sales Manager,2024-09-01,,No,3,3,40400,2.2
+223,47,Female,Finance,Finance Analyst,2025-09-01,,No,3,4,64300,1.2
+224,48,Female,Sales,Sales Executive,2024-02-06,,No,4,3,47200,2.8
+225,40,Female,Operations,Operations Executive,2025-07-02,,No,4,1,34600,1.4
+226,50,Female,IT,Developer,2025-10-22,,No,4,3,55400,1.1
+227,32,Female,IT,Developer,2025-07-08,,No,4,5,47500,1.4
+228,27,Female,Sales,Sales Manager,2024-06-03,,No,3,3,70300,2.5
+229,55,Male,Marketing,Marketing Executive,2021-03-27,,No,4,4,58500,5.7
+230,25,Female,Operations,Logistics Coordinator,2020-08-28,,No,4,4,42500,6.3
+231,57,Female,Finance,Accountant,2024-08-08,,No,2,4,34800,2.3
+232,58,Male,Sales,Sales Manager,2021-09-09,2024-04-27,Yes,1,4,47900,5.2
+233,54,Male,Marketing,Marketing Executive,2024-05-28,,No,3,4,55900,2.5
+234,34,Female,Sales,Sales Manager,2023-09-22,,No,3,3,53700,3.2
+235,47,Female,Operations,Logistics Coordinator,2019-07-22,,No,2,4,73500,7.4
+236,28,Female,Finance,Accountant,2021-08-28,,No,4,4,55700,5.3
+237,35,Male,HR,HR Executive,2020-08-16,,No,4,5,50100,6.3
+238,55,Male,IT,Data Analyst,2021-09-23,,No,3,1,61000,5.2
+239,42,Male,Finance,Accountant,2025-06-19,,No,4,4,39600,1.5
+240,44,Male,HR,HR Manager,2021-04-09,2023-01-05,Yes,2,5,46400,5.6
+241,25,Male,Operations,Operations Executive,2025-08-15,,No,2,3,39100,1.3
+242,25,Female,IT,Data Analyst,2021-08-12,2022-06-11,Yes,1,3,65300,5.3
+243,38,Male,Operations,Logistics Coordinator,2023-12-23,,No,3,4,47300,2.9
+244,50,Female,Operations,Operations Executive,2022-11-22,,No,2,3,65600,4.0
+245,44,Male,Sales,Sales Manager,2019-09-23,,No,2,5,48800,7.2
+246,22,Male,Finance,Finance Analyst,2019-07-21,2021-10-04,Yes,1,4,59300,7.4
+247,29,Female,HR,HR Manager,2022-01-06,2025-09-14,Yes,4,3,41200,4.9
+248,34,Female,Marketing,Marketing Executive,2022-05-31,,No,4,4,58800,4.5
+249,31,Male,IT,IT Support,2020-10-19,,No,2,3,52000,6.1
+250,47,Female,IT,Developer,2022-07-14,,No,3,3,51900,4.4
+251,47,Male,Operations,Operations Executive,2023-12-19,,No,3,3,39100,3.0
+252,58,Male,Sales,Sales Executive,2021-10-06,,No,1,2,52100,5.2
+253,36,Female,Finance,Accountant,2019-05-09,,No,3,5,62400,7.6
+254,58,Female,HR,HR Executive,2025-09-06,,No,3,3,69400,1.2
+255,32,Male,Sales,Sales Manager,2024-01-02,,No,4,4,70000,2.9
+256,35,Female,Marketing,Marketing Executive,2025-05-26,,No,4,5,57900,1.5
+257,36,Male,Finance,Finance Analyst,2022-10-02,,No,4,2,54100,4.2
+258,46,Female,Operations,Logistics Coordinator,2022-02-03,,No,1,3,52400,4.8
+259,51,Male,Finance,Accountant,2025-08-05,,No,3,3,59600,1.3
+260,30,Female,IT,IT Support,2019-12-24,,No,3,3,69300,6.9
+261,55,Female,Operations,Operations Executive,2024-06-25,2026-12-01,Yes,3,4,59000,2.4
+262,57,Female,Sales,Sales Executive,2022-11-27,,No,3,5,77700,4.0
+263,30,Female,Sales,Sales Executive,2024-08-29,,No,3,2,36300,2.3
+264,22,Male,Marketing,Marketing Executive,2019-06-14,,No,3,3,61800,7.5
+265,22,Female,IT,IT Support,2023-06-20,,No,1,5,51800,3.5
+266,56,Female,IT,IT Support,2019-11-08,,No,4,1,61900,7.1
+267,43,Female,Operations,Operations Executive,2023-04-01,,No,1,3,75800,3.7
+268,38,Female,HR,HR Manager,2022-10-10,,No,3,2,41900,4.1
+269,25,Male,Operations,Operations Executive,2026-05-17,,No,4,4,57200,0.5
+270,39,Female,Finance,Accountant,2023-09-01,2026-12-01,Yes,4,3,61300,3.3
+271,55,Female,HR,HR Executive,2019-02-10,,No,2,2,50700,7.8
+272,55,Female,Sales,Sales Manager,2023-07-04,,No,3,2,43000,3.4
+273,29,Female,Sales,Sales Executive,2026-05-22,2026-12-01,Yes,4,4,37200,0.5
+274,29,Male,Operations,Logistics Coordinator,2023-06-18,,No,2,3,59800,3.5
+275,47,Male,IT,IT Support,2024-05-10,,No,3,3,61400,2.6
+276,31,Female,Sales,Sales Executive,2024-03-01,,No,4,3,61500,2.8
+277,31,Female,HR,HR Manager,2024-11-27,,No,4,4,56500,2.0
+278,39,Male,Operations,Logistics Coordinator,2023-08-22,,No,3,5,57500,3.3
+279,38,Female,Sales,Sales Manager,2026-01-07,,No,4,4,61200,0.9
+280,34,Female,Marketing,Marketing Executive,2025-10-19,,No,4,3,26200,1.1
+281,46,Female,Sales,Sales Executive,2020-07-11,,No,4,3,55100,6.4
+282,56,Female,Operations,Logistics Coordinator,2023-01-17,,No,3,3,43800,3.9
+283,40,Female,IT,Data Analyst,2026-04-27,,No,3,3,63600,0.6
+284,37,Female,Sales,Sales Manager,2024-08-09,,No,1,5,84500,2.3
+285,43,Female,Operations,Operations Executive,2024-10-11,,No,3,2,41800,2.1
+286,34,Male,IT,IT Support,2026-06-09,,No,2,3,56000,0.5
+287,46,Male,Marketing,Marketing Executive,2023-01-16,,No,1,4,39900,3.9
+288,25,Female,IT,IT Support,2021-03-08,,No,3,4,78900,5.7
+289,57,Male,Sales,Sales Executive,2023-11-28,,No,4,2,55500,3.0
+290,29,Female,Sales,Sales Manager,2024-07-23,2026-12-01,Yes,3,2,59800,2.4
+291,37,Male,Sales,Sales Executive,2020-05-20,,No,3,3,40900,6.5
+292,54,Female,Sales,Sales Executive,2019-03-23,,No,4,4,34600,7.7
+293,34,Female,Sales,Sales Executive,2025-02-19,,No,3,1,27500,1.8
+294,31,Male,Sales,Sales Executive,2025-10-08,,No,2,5,43200,1.1
+295,28,Male,Operations,Operations Executive,2021-10-22,,No,3,3,54400,5.1
+296,36,Male,Sales,Sales Manager,2023-11-15,,No,4,3,34200,3.0
+297,44,Female,IT,IT Support,2023-03-13,,No,4,4,63900,3.7
+298,51,Male,Sales,Sales Executive,2025-03-25,,No,3,3,39500,1.7
+299,27,Female,Sales,Sales Executive,2022-07-24,,No,3,2,34000,4.4
+300,47,Male,Marketing,Content Specialist,2019-08-12,,No,4,4,70700,7.3
+301,43,Male,Operations,Logistics Coordinator,2023-06-13,,No,4,3,48500,3.5
+302,59,Female,IT,Developer,2022-08-23,2024-02-26,Yes,3,4,44700,4.3
+303,54,Female,Sales,Sales Executive,2021-08-25,,No,4,4,56000,5.3
+304,27,Female,Operations,Operations Executive,2025-11-26,,No,1,5,53800,1.0
+305,34,Male,Sales,Sales Executive,2023-06-30,,No,2,4,51300,3.4
+306,45,Female,IT,Data Analyst,2021-10-25,2024-03-14,Yes,4,4,70800,5.1
+307,25,Male,IT,Developer,2025-06-26,2026-12-01,Yes,1,3,34000,1.4
+308,51,Female,Operations,Operations Executive,2026-02-03,,No,3,2,40500,0.8
+309,58,Female,Operations,Logistics Coordinator,2022-10-26,,No,3,2,54800,4.1
+310,48,Male,Finance,Accountant,2020-06-14,,No,3,4,45200,6.5
+311,50,Female,IT,Developer,2019-04-27,,No,1,5,42500,7.6
+312,26,Female,Operations,Logistics Coordinator,2019-03-26,,No,1,2,33700,7.7
+313,42,Male,Operations,Logistics Coordinator,2019-06-17,2022-02-28,Yes,2,3,48800,7.5
+314,27,Male,Operations,Operations Executive,2019-12-14,,No,3,4,49900,7.0
+315,30,Female,Marketing,Content Specialist,2023-10-28,,No,3,4,56500,3.1
+316,22,Male,Sales,Sales Manager,2020-10-04,,No,3,3,54200,6.2
+317,53,Female,HR,HR Manager,2023-04-16,,No,1,2,46700,3.6
+318,28,Male,IT,IT Support,2021-04-10,2022-08-05,Yes,1,4,41500,5.6
+319,31,Male,IT,Developer,2019-02-05,,No,3,3,49200,7.8
+320,55,Male,Operations,Logistics Coordinator,2024-02-04,,No,4,2,53300,2.8
+321,26,Male,Sales,Sales Executive,2024-06-15,,No,3,2,66200,2.5
+322,45,Female,Finance,Finance Analyst,2023-07-24,,No,2,3,44300,3.4
+323,52,Female,IT,Developer,2024-03-22,,No,3,4,47800,2.7
+324,53,Female,Marketing,Content Specialist,2023-02-11,,No,1,3,37600,3.8
+325,42,Male,Sales,Sales Executive,2022-09-10,,No,4,3,59100,4.2
+326,22,Male,IT,Data Analyst,2026-01-10,2026-12-01,Yes,2,3,64300,0.9
+327,51,Female,Sales,Sales Manager,2019-08-11,,No,3,3,45000,7.3
+328,29,Female,Sales,Sales Manager,2024-02-07,,No,2,3,56400,2.8
+329,48,Female,Operations,Operations Executive,2021-01-17,,No,3,3,37700,5.9
+330,39,Female,HR,HR Executive,2019-06-05,2019-12-12,Yes,3,3,47700,7.5
+331,31,Female,Operations,Logistics Coordinator,2021-09-13,,No,2,2,21200,5.2
+332,34,Male,IT,Developer,2019-04-24,2022-05-18,Yes,4,2,40100,7.6
+333,55,Female,Sales,Sales Executive,2025-07-24,,No,1,2,56600,1.4
+334,38,Male,Marketing,Content Specialist,2023-04-26,,No,4,5,61100,3.6
+335,24,Female,Sales,Sales Executive,2022-08-15,,No,1,3,62500,4.3
+336,46,Female,Operations,Operations Executive,2026-05-20,,No,3,2,59800,0.5
+337,47,Male,Sales,Sales Manager,2023-10-31,,No,3,4,52000,3.1
+338,35,Male,Marketing,Marketing Executive,2019-03-16,2020-06-14,Yes,2,3,69200,7.7
+339,23,Female,Sales,Sales Manager,2020-08-29,2024-01-22,Yes,1,2,37600,6.3
+340,35,Male,IT,Developer,2020-03-11,,No,4,4,40000,6.7
+341,40,Male,Operations,Logistics Coordinator,2026-01-25,,No,3,2,58600,0.8
+342,40,Female,IT,Developer,2022-06-01,,No,1,3,49200,4.5
+343,41,Female,Finance,Accountant,2024-04-29,,No,2,2,52100,2.6
+344,56,Male,Marketing,Content Specialist,2020-04-23,,No,1,3,53700,6.6
+345,58,Female,Sales,Sales Manager,2025-03-18,,No,2,3,42700,1.7
+346,46,Male,Operations,Operations Executive,2021-07-19,2024-01-09,Yes,2,4,59900,5.4
+347,24,Female,Operations,Operations Executive,2025-06-22,,No,3,3,37700,1.4
+348,50,Female,Sales,Sales Executive,2022-09-29,,No,4,2,36100,4.2
+349,38,Female,IT,IT Support,2024-09-02,,No,4,2,52300,2.2
+350,31,Male,HR,HR Manager,2019-11-19,,No,4,3,55700,7.0
+351,30,Female,Marketing,Content Specialist,2026-05-25,2026-12-01,Yes,2,3,30800,0.5
+352,55,Male,Sales,Sales Manager,2024-12-24,,No,3,1,52800,1.9
+353,50,Male,IT,Data Analyst,2023-06-05,,No,4,2,43700,3.5
+354,34,Female,Marketing,Marketing Executive,2025-08-24,,No,4,3,26500,1.3
+355,33,Female,Marketing,Content Specialist,2021-05-06,,No,4,3,49700,5.6
+356,35,Male,Sales,Sales Manager,2024-05-11,2026-12-01,Yes,3,4,48800,2.6
+357,36,Female,Operations,Operations Executive,2026-03-21,,No,2,3,30500,0.7
+358,29,Female,Sales,Sales Manager,2024-11-29,,No,4,3,42300,2.0
+359,51,Female,Operations,Operations Executive,2019-11-18,,No,2,4,36300,7.0
+360,44,Female,IT,Data Analyst,2024-12-24,,No,2,4,42900,1.9
+361,41,Male,Sales,Sales Manager,2019-02-15,,No,2,2,71300,7.8
+362,52,Female,Marketing,Content Specialist,2020-02-13,,No,3,2,49000,6.8
+363,28,Male,Operations,Operations Executive,2020-01-30,,No,4,5,47500,6.8
+364,44,Male,Marketing,Content Specialist,2026-04-10,2026-12-01,Yes,1,3,27200,0.6
+365,26,Male,Operations,Logistics Coordinator,2022-02-07,,No,4,3,66500,4.8
+366,43,Male,HR,HR Manager,2019-05-27,,No,4,1,53900,7.5
+367,45,Female,Sales,Sales Executive,2024-11-20,2026-12-01,Yes,2,3,34400,2.0
+368,50,Male,Sales,Sales Executive,2021-02-04,,No,1,3,60900,5.8
+369,59,Female,IT,Developer,2024-11-01,2025-06-27,Yes,3,3,26000,2.1
+370,34,Female,IT,Developer,2025-07-02,,No,3,5,62400,1.4
+371,38,Male,IT,Developer,2021-07-01,,No,2,4,51900,5.4
+372,54,Female,IT,Data Analyst,2023-07-14,,No,4,5,45900,3.4
+373,56,Female,HR,HR Manager,2022-07-12,,No,3,4,51300,4.4
+374,30,Male,Sales,Sales Executive,2026-05-19,,No,3,3,41300,0.5
+375,46,Male,IT,Developer,2020-08-16,,No,3,3,55600,6.3
+376,30,Male,HR,HR Manager,2021-04-14,,No,4,3,63500,5.6
+377,46,Female,IT,Developer,2024-10-13,,No,1,4,59400,2.1
+378,33,Female,Operations,Logistics Coordinator,2025-04-28,,No,4,2,51200,1.6
+379,36,Male,Sales,Sales Manager,2022-06-27,,No,3,4,61400,4.4
+380,40,Male,Finance,Finance Analyst,2020-08-08,,No,4,2,77300,6.3
+381,56,Female,Finance,Accountant,2026-02-09,,No,3,5,60600,0.8
+382,42,Male,HR,HR Manager,2024-01-18,,No,3,4,70200,2.9
+383,46,Male,IT,IT Support,2021-06-30,,No,4,5,55300,5.4
+384,50,Female,Operations,Logistics Coordinator,2020-02-22,,No,3,4,75800,6.8
+385,38,Female,IT,Developer,2020-11-23,,No,3,3,26600,6.0
+386,44,Female,Marketing,Content Specialist,2022-12-25,,No,4,4,58200,3.9
+387,28,Female,Operations,Operations Executive,2019-11-01,,No,4,3,61300,7.1
+388,48,Female,IT,IT Support,2019-09-07,,No,2,3,37400,7.2
+389,33,Male,Operations,Operations Executive,2024-01-23,,No,3,3,51200,2.9
+390,44,Female,Finance,Finance Analyst,2019-05-24,,No,1,4,85200,7.5
+391,40,Female,IT,Developer,2024-04-22,,No,1,3,64900,2.6
+392,53,Female,Marketing,Content Specialist,2024-10-13,,No,3,3,48600,2.1
+393,23,Female,IT,Developer,2025-06-15,,No,3,5,52400,1.5
+394,30,Male,Marketing,Marketing Executive,2019-07-19,2021-01-25,Yes,4,3,43100,7.4
+395,39,Female,HR,HR Manager,2022-08-26,,No,3,4,49400,4.3
+396,35,Female,Operations,Operations Executive,2025-03-05,,No,4,5,66100,1.7
+397,31,Male,IT,IT Support,2020-03-01,,No,4,4,46800,6.8
+398,39,Male,Sales,Sales Executive,2025-06-17,,No,2,5,48200,1.5
+399,52,Male,IT,Developer,2022-03-18,,No,2,4,63200,4.7
+400,23,Female,Operations,Logistics Coordinator,2025-07-10,,No,4,5,47800,1.4
+401,36,Female,Operations,Operations Executive,2025-03-28,,No,4,2,46100,1.7
+402,43,Female,IT,Data Analyst,2023-06-02,,No,3,4,42800,3.5
+403,34,Male,IT,Developer,2020-04-22,,No,1,1,40700,6.6
+404,34,Male,IT,Data Analyst,2024-02-26,,No,4,3,50700,2.8
+405,31,Female,Operations,Logistics Coordinator,2020-11-14,,No,3,4,50900,6.0
+406,26,Male,Sales,Sales Manager,2022-02-07,,No,3,3,44300,4.8
+407,50,Male,Operations,Operations Executive,2019-03-09,,No,3,3,52300,7.7
+408,25,Male,Operations,Operations Executive,2023-10-02,,No,3,2,51600,3.2
+409,53,Male,Sales,Sales Executive,2021-02-20,,No,4,4,47400,5.8
+410,51,Female,IT,Developer,2020-01-16,,No,3,2,36900,6.9
+411,41,Male,Finance,Accountant,2024-07-11,,No,4,3,47200,2.4
+412,58,Female,Operations,Logistics Coordinator,2022-05-06,,No,3,1,67500,4.6
+413,40,Female,Operations,Operations Executive,2022-02-12,2025-02-18,Yes,1,4,62000,4.8
+414,32,Female,Operations,Operations Executive,2020-11-10,,No,1,2,31200,6.1
+415,25,Female,HR,HR Executive,2023-01-15,2025-05-14,Yes,1,4,43000,3.9
+416,54,Male,Sales,Sales Manager,2019-11-30,,No,2,2,44400,7.0
+417,59,Female,IT,IT Support,2026-05-31,2026-12-01,Yes,1,4,58700,0.5
+418,57,Male,Finance,Finance Analyst,2025-03-29,,No,4,4,50000,1.7
+419,57,Male,Finance,Accountant,2024-05-17,2026-12-01,Yes,3,2,48200,2.5
+420,31,Male,Sales,Sales Manager,2020-05-08,2023-12-29,Yes,3,3,72400,6.6
+421,51,Female,Finance,Finance Analyst,2022-08-11,,No,3,1,50200,4.3
+422,27,Male,Operations,Operations Executive,2020-04-22,2022-02-14,Yes,3,3,50100,6.6
+423,22,Female,Operations,Logistics Coordinator,2020-01-04,,No,3,1,67400,6.9
+424,27,Female,Operations,Logistics Coordinator,2022-07-11,,No,4,4,47800,4.4
+425,57,Female,Operations,Operations Executive,2024-03-05,,No,4,2,55400,2.7
+426,31,Male,Operations,Logistics Coordinator,2024-12-11,,No,2,4,49000,2.0
+427,37,Male,Sales,Sales Executive,2021-10-04,,No,4,3,62100,5.2
+428,32,Male,Operations,Operations Executive,2026-04-19,,No,3,5,67800,0.6
+429,28,Female,HR,HR Executive,2019-03-26,,No,4,4,38800,7.7
+430,46,Male,HR,HR Executive,2025-11-12,,No,3,2,43000,1.1
+431,38,Female,IT,IT Support,2025-02-11,2026-11-01,Yes,1,4,48700,1.8
+432,37,Male,Operations,Logistics Coordinator,2025-03-29,,No,1,5,52200,1.7
+433,49,Male,Finance,Accountant,2024-10-05,2026-12-01,Yes,2,2,37900,2.2
+434,55,Female,IT,Data Analyst,2022-06-02,,No,4,3,55000,4.5
+435,43,Female,IT,Developer,2025-01-19,,No,3,4,64100,1.9
+436,58,Female,Operations,Logistics Coordinator,2020-05-16,,No,1,3,75200,6.5
+437,51,Female,Operations,Logistics Coordinator,2022-10-17,,No,3,3,47500,4.1
+438,35,Female,Sales,Sales Manager,2025-07-08,,No,2,5,71700,1.4
+439,31,Female,Sales,Sales Manager,2025-12-24,,No,1,3,35300,0.9
+440,23,Male,IT,IT Support,2019-06-10,,No,3,3,56600,7.5
+441,30,Female,Sales,Sales Executive,2026-04-16,,No,2,4,24600,0.6
+442,56,Male,Finance,Accountant,2024-08-20,2026-07-22,Yes,2,3,53300,2.3
+443,26,Female,Sales,Sales Manager,2026-06-19,,No,3,4,65900,0.5
+444,57,Male,Finance,Accountant,2020-12-03,,No,4,3,61100,6.0
+445,33,Female,Operations,Operations Executive,2022-12-16,,No,4,4,45500,4.0
+446,45,Female,Operations,Logistics Coordinator,2021-01-01,,No,4,3,50800,5.9
+447,39,Female,Sales,Sales Manager,2019-12-20,2023-03-14,Yes,1,3,52800,7.0
+448,30,Female,Sales,Sales Executive,2019-07-25,,No,3,4,64900,7.4
+449,59,Male,IT,Developer,2024-04-13,2025-12-27,Yes,2,3,32100,2.6
+450,26,Male,Finance,Accountant,2023-02-18,,No,2,5,56100,3.8
+451,23,Male,IT,Developer,2025-05-18,,No,3,3,55900,1.5
+452,32,Male,HR,HR Manager,2023-12-28,,No,4,2,57200,2.9
+453,49,Female,IT,Data Analyst,2024-05-29,,No,3,1,55300,2.5
+454,43,Female,Sales,Sales Executive,2022-09-02,,No,2,4,60800,4.2
+455,59,Male,Operations,Operations Executive,2022-03-19,,No,1,4,48400,4.7
+456,30,Female,Marketing,Marketing Executive,2023-12-24,,No,3,4,53300,2.9
+457,23,Male,IT,IT Support,2021-08-15,,No,4,4,72900,5.3
+458,52,Male,Marketing,Content Specialist,2023-09-04,,No,3,3,48100,3.2
+459,51,Male,IT,IT Support,2021-09-03,,No,1,2,36000,5.2
+460,42,Female,IT,IT Support,2019-09-19,,No,2,3,69000,7.2
+461,23,Female,IT,Data Analyst,2019-05-24,,No,4,4,60000,7.5
+462,32,Female,IT,IT Support,2026-04-10,,No,4,3,47800,0.6
+463,49,Male,Operations,Operations Executive,2022-01-05,2023-11-15,Yes,1,4,52800,4.9
+464,53,Female,Marketing,Content Specialist,2023-04-06,,No,4,3,56600,3.7
+465,36,Male,Operations,Operations Executive,2021-05-20,,No,4,3,46900,5.5
+466,55,Male,Sales,Sales Manager,2024-09-26,,No,3,4,37400,2.2
+467,28,Female,IT,Developer,2021-08-10,,No,4,3,59600,5.3
+468,55,Male,IT,Developer,2025-02-14,,No,3,4,64600,1.8
+469,51,Female,Sales,Sales Manager,2026-05-22,,No,2,5,64300,0.5
+470,53,Female,IT,Data Analyst,2025-07-09,,No,3,3,40000,1.4
+471,44,Male,Sales,Sales Executive,2020-11-27,,No,2,4,63800,6.0
+472,32,Male,Sales,Sales Manager,2024-07-30,,No,3,3,35500,2.3
+473,43,Male,Marketing,Content Specialist,2022-08-29,,No,3,3,41200,4.3
+474,53,Female,Marketing,Content Specialist,2023-12-10,,No,3,3,60300,3.0
+475,39,Male,Marketing,Content Specialist,2021-10-31,,No,1,3,73600,5.1
+476,53,Female,Sales,Sales Executive,2026-06-30,,No,4,5,42100,0.4
+477,30,Male,Sales,Sales Executive,2021-10-08,,No,4,5,61800,5.2
+478,45,Female,Sales,Sales Manager,2025-12-30,,No,2,3,45100,0.9
+479,41,Female,Sales,Sales Executive,2021-09-26,,No,4,4,49500,5.2
+480,33,Male,Sales,Sales Manager,2023-09-02,,No,4,4,53300,3.2
+481,39,Male,Operations,Operations Executive,2019-04-16,,No,2,3,46500,7.6
+482,31,Male,Operations,Operations Executive,2020-08-02,,No,3,5,68100,6.3
+483,24,Female,Sales,Sales Manager,2025-08-08,,No,4,3,52700,1.3
+484,58,Male,HR,HR Manager,2024-10-22,,No,2,3,56300,2.1
+485,59,Female,Operations,Operations Executive,2019-11-05,,No,3,3,43800,7.1
+486,51,Male,Finance,Finance Analyst,2025-12-27,,No,2,4,55000,0.9
+487,35,Male,IT,Data Analyst,2021-03-03,,No,3,5,67000,5.8
+488,47,Female,IT,IT Support,2023-04-23,,No,4,3,71400,3.6
+489,38,Female,HR,HR Executive,2020-04-07,2021-08-29,Yes,4,3,38400,6.7
+490,29,Female,Finance,Accountant,2023-11-15,,No,2,3,41500,3.0
+491,31,Male,Marketing,Marketing Executive,2025-11-11,,No,4,2,42100,1.1
+492,28,Male,IT,Developer,2020-09-02,2024-04-16,Yes,2,2,35500,6.2
+493,27,Female,Operations,Logistics Coordinator,2025-04-05,,No,4,4,63000,1.7
+494,23,Female,Sales,Sales Executive,2022-09-28,,No,4,2,44400,4.2
+495,59,Male,Finance,Accountant,2019-02-25,2019-10-10,Yes,1,4,71700,7.8
+496,45,Female,Operations,Logistics Coordinator,2020-11-19,,No,3,5,42100,6.0
+497,52,Female,Sales,Sales Executive,2020-09-15,,No,2,3,53900,6.2
+498,57,Male,IT,Data Analyst,2019-11-03,,No,4,3,66200,7.1
+499,41,Female,Finance,Accountant,2025-05-21,2026-12-01,Yes,2,4,49200,1.5
+500,23,Male,IT,Data Analyst,2023-12-15,,No,3,4,53300,3.0
+501,38,Male,Operations,Logistics Coordinator,2024-12-15,,No,4,3,68400,2.0
+502,45,Male,IT,IT Support,2025-07-27,,No,4,5,43400,1.3
+503,25,Male,IT,Developer,2022-08-08,,No,3,3,43500,4.3
+504,44,Female,Operations,Operations Executive,2023-07-10,,No,2,4,56600,3.4
+505,58,Female,Sales,Sales Executive,2024-07-26,,No,3,3,65100,2.4
+506,50,Male,Operations,Logistics Coordinator,2021-05-09,,No,4,5,49500,5.6
+507,24,Male,Sales,Sales Manager,2021-07-02,,No,4,3,67000,5.4
+508,41,Female,IT,IT Support,2021-08-13,,No,2,4,55600,5.3
+509,44,Male,IT,Data Analyst,2020-06-05,,No,3,4,37200,6.5
+510,53,Female,IT,Developer,2019-05-11,,No,3,4,34000,7.6
+511,34,Male,Sales,Sales Manager,2020-05-12,2020-12-18,Yes,2,2,65600,6.6
+512,46,Male,HR,HR Executive,2025-05-21,,No,2,4,67900,1.5
+513,41,Female,IT,Developer,2022-04-17,,No,2,3,34800,4.6
+514,58,Female,Operations,Logistics Coordinator,2022-04-20,,No,4,4,64300,4.6
+515,40,Female,Operations,Operations Executive,2021-07-25,,No,1,5,64300,5.4
+516,30,Male,Finance,Accountant,2024-01-01,,No,4,4,60100,2.9
+517,25,Male,Operations,Operations Executive,2023-03-01,2025-08-18,Yes,3,5,62900,3.8
+518,24,Female,Operations,Operations Executive,2020-08-27,,No,3,4,68700,6.3
+519,23,Male,IT,Developer,2026-04-22,,No,3,2,58000,0.6
+520,48,Male,Sales,Sales Executive,2022-09-30,2026-08-05,Yes,3,3,72300,4.2
+521,56,Female,Finance,Accountant,2019-02-03,,No,2,4,43600,7.8
+522,45,Female,HR,HR Manager,2019-04-18,,No,4,4,61400,7.6
+523,56,Female,Sales,Sales Executive,2020-12-27,,No,4,4,48200,5.9
+524,58,Female,Operations,Logistics Coordinator,2025-10-15,,No,1,4,53000,1.1
+525,31,Male,Operations,Logistics Coordinator,2026-05-13,,No,4,3,58900,0.6
+526,26,Female,IT,IT Support,2021-03-21,2024-07-05,Yes,1,3,78300,5.7
+527,55,Female,Finance,Accountant,2020-01-04,2023-04-03,Yes,3,3,62200,6.9
+528,28,Male,Finance,Accountant,2024-05-31,,No,2,2,59100,2.5
+529,30,Male,Operations,Operations Executive,2019-10-22,,No,1,5,53300,7.1
+530,37,Male,IT,Data Analyst,2025-05-23,,No,3,4,52500,1.5
+531,38,Female,Finance,Finance Analyst,2024-09-24,,No,3,5,36100,2.2
+532,43,Male,Sales,Sales Executive,2021-11-13,,No,3,3,44600,5.1
+533,34,Male,Sales,Sales Manager,2025-03-27,2026-12-01,Yes,3,3,28800,1.7
+534,56,Male,IT,Developer,2025-12-10,,No,4,3,56000,1.0
+535,27,Male,Sales,Sales Executive,2025-06-19,2026-12-01,Yes,2,4,58500,1.5
+536,46,Female,Sales,Sales Executive,2022-08-07,,No,3,4,64300,4.3
+537,36,Male,IT,IT Support,2026-05-20,,No,1,3,59900,0.5
+538,50,Female,Marketing,Content Specialist,2025-07-31,,No,1,3,63800,1.3
+539,54,Male,HR,HR Manager,2023-03-10,,No,4,3,52800,3.7
+540,52,Female,Operations,Operations Executive,2026-04-27,,No,3,3,59200,0.6
+541,49,Female,Marketing,Content Specialist,2025-08-25,,No,2,4,59700,1.3
+542,59,Female,Finance,Accountant,2021-12-15,2023-12-07,Yes,2,3,67600,5.0
+543,43,Female,Operations,Operations Executive,2025-09-08,,No,4,3,50000,1.2
+544,46,Female,Sales,Sales Executive,2022-04-19,2023-01-18,Yes,2,3,59700,4.6
+545,56,Male,Sales,Sales Manager,2019-01-22,,No,4,4,48900,7.9
+546,42,Female,Operations,Logistics Coordinator,2022-12-04,,No,3,4,25400,4.0
+547,42,Female,Operations,Logistics Coordinator,2024-07-17,,No,1,3,80300,2.4
+548,38,Female,Sales,Sales Executive,2025-10-23,,No,1,3,60000,1.1
+549,38,Female,Marketing,Content Specialist,2021-02-04,,No,4,5,61300,5.8
+550,48,Male,Sales,Sales Manager,2023-09-06,,No,3,3,42700,3.2
+551,45,Male,Sales,Sales Executive,2022-03-07,2023-09-09,Yes,3,3,48600,4.7
+552,34,Female,Sales,Sales Executive,2024-03-03,,No,1,2,52600,2.7
+553,24,Female,HR,HR Executive,2021-04-23,,No,4,3,47800,5.6
+554,22,Male,IT,IT Support,2025-01-23,,No,1,3,69400,1.9
+555,26,Female,Operations,Operations Executive,2022-12-19,,No,2,5,31000,4.0
+556,56,Male,IT,Data Analyst,2019-03-16,,No,3,2,62400,7.7
+557,33,Female,Sales,Sales Manager,2020-08-30,2024-09-14,Yes,4,5,71500,6.3
+558,46,Male,HR,HR Manager,2022-11-18,,No,4,4,61300,4.0
+559,39,Male,Sales,Sales Executive,2023-10-05,,No,4,2,50500,3.2
+560,39,Male,Sales,Sales Executive,2020-06-18,,No,2,1,37900,6.5
+561,30,Male,IT,Data Analyst,2023-02-01,,No,1,4,41000,3.8
+562,56,Female,IT,Developer,2021-09-28,,No,3,2,38200,5.2
+563,51,Male,Sales,Sales Manager,2019-12-11,,No,2,3,52700,7.0
+564,26,Female,IT,Data Analyst,2020-04-12,,No,4,3,39400,6.6
+565,39,Male,Sales,Sales Executive,2023-12-27,,No,4,4,41300,2.9
+566,57,Male,Finance,Accountant,2023-02-21,,No,4,4,64000,3.8
+567,49,Male,IT,IT Support,2026-02-14,,No,3,4,50600,0.8
+568,43,Male,Sales,Sales Manager,2023-06-12,,No,2,3,51800,3.5
+569,34,Male,IT,Data Analyst,2025-06-06,,No,3,3,35500,1.5
+570,33,Female,Sales,Sales Manager,2021-11-30,,No,1,4,79200,5.0
+571,38,Female,HR,HR Manager,2020-02-29,,No,1,3,45900,6.8
+572,52,Female,Sales,Sales Manager,2021-07-07,,No,3,3,45600,5.4
+573,49,Male,Marketing,Content Specialist,2022-03-19,2024-02-15,Yes,2,4,60700,4.7
+574,37,Male,HR,HR Executive,2022-11-02,2026-03-16,Yes,1,3,55900,4.1
+575,28,Female,Operations,Operations Executive,2022-02-28,,No,2,2,37700,4.8
+576,33,Male,IT,Data Analyst,2022-05-19,,No,2,3,51700,4.5
+577,38,Male,Sales,Sales Executive,2023-01-11,,No,1,3,44500,3.9
+578,27,Male,Marketing,Content Specialist,2019-09-22,,No,3,2,59200,7.2
+579,24,Female,Marketing,Marketing Executive,2025-04-19,,No,1,2,68100,1.6
+580,50,Male,Operations,Logistics Coordinator,2023-01-25,,No,3,3,75600,3.9
+581,22,Female,Sales,Sales Manager,2026-02-02,,No,3,3,56400,0.8
+582,40,Male,Marketing,Marketing Executive,2025-01-11,,No,2,4,69500,1.9
+583,48,Female,Operations,Logistics Coordinator,2020-07-10,,No,2,2,20000,6.4
+584,50,Male,HR,HR Manager,2020-07-03,,No,3,2,46000,6.4
+585,30,Female,IT,Data Analyst,2020-09-06,,No,4,4,63700,6.2
+586,33,Male,Finance,Accountant,2025-09-25,,No,2,2,52900,1.2
+587,54,Male,Sales,Sales Executive,2023-01-30,,No,4,1,62100,3.8
+588,39,Male,Operations,Operations Executive,2024-09-24,2026-12-01,Yes,2,4,57900,2.2
+589,48,Female,Marketing,Marketing Executive,2026-03-27,,No,2,4,38300,0.7
+590,37,Male,Operations,Operations Executive,2019-01-04,,No,4,5,45800,7.9
+591,54,Female,IT,IT Support,2025-11-20,,No,2,3,60300,1.0
+592,57,Male,IT,IT Support,2019-05-04,,No,4,3,33100,7.6
+593,39,Male,Sales,Sales Manager,2021-12-24,,No,3,5,63500,4.9
+594,37,Male,HR,HR Manager,2019-11-24,,No,4,3,62100,7.0
+595,33,Female,Marketing,Marketing Executive,2022-01-16,,No,4,3,59700,4.9
+596,34,Female,Operations,Logistics Coordinator,2022-04-13,,No,4,3,45600,4.6
+597,29,Female,Sales,Sales Executive,2021-05-11,,No,4,4,36600,5.6
+598,37,Female,Sales,Sales Manager,2023-02-24,,No,2,3,49200,3.8
+599,30,Female,Sales,Sales Executive,2023-06-27,,No,3,5,62900,3.4
+600,36,Male,IT,Data Analyst,2024-03-06,,No,4,4,73800,2.7
+601,22,Male,Marketing,Content Specialist,2025-09-06,,No,2,4,43300,1.2
+602,51,Female,Sales,Sales Manager,2019-11-27,,No,4,3,48600,7.0
+603,31,Female,IT,Developer,2020-07-28,,No,3,1,50900,6.3
+604,26,Female,IT,Developer,2021-12-05,,No,3,4,62000,5.0
+605,43,Female,Operations,Operations Executive,2022-09-28,,No,3,3,52400,4.2
+606,54,Female,Sales,Sales Manager,2025-06-14,,No,4,4,60600,1.5
+607,23,Male,Sales,Sales Manager,2025-10-25,2026-12-01,Yes,3,2,70700,1.1
+608,44,Female,IT,Data Analyst,2024-11-14,,No,4,3,54500,2.0
+609,42,Female,IT,Data Analyst,2023-10-26,,No,4,2,56800,3.1
+610,48,Female,HR,HR Executive,2024-07-13,,No,3,2,55000,2.4
+611,56,Female,Marketing,Content Specialist,2025-05-16,2026-12-01,Yes,4,3,51200,1.5
+612,35,Female,Marketing,Content Specialist,2021-11-10,,No,4,3,50800,5.1
+613,54,Female,Sales,Sales Manager,2025-05-18,,No,2,4,52000,1.5
+614,44,Female,IT,Data Analyst,2023-01-24,,No,1,2,58600,3.9
+615,33,Female,Marketing,Marketing Executive,2025-02-21,,No,4,2,61300,1.8
+616,31,Female,Operations,Logistics Coordinator,2023-05-27,,No,2,3,27700,3.5
+617,38,Female,Sales,Sales Executive,2021-03-22,,No,1,5,59000,5.7
+618,28,Male,Operations,Logistics Coordinator,2020-07-28,,No,4,2,42000,6.3
+619,36,Female,Sales,Sales Manager,2025-07-12,,No,4,2,37800,1.4
+620,23,Female,Marketing,Content Specialist,2020-12-16,2022-02-28,Yes,2,2,63800,6.0
+621,42,Female,Finance,Accountant,2019-02-01,,No,3,4,73400,7.8
+622,39,Male,Operations,Operations Executive,2023-04-02,,No,4,3,67300,3.7
+623,34,Female,Finance,Accountant,2021-03-17,,No,2,4,61800,5.7
+624,28,Female,Sales,Sales Manager,2023-07-27,,No,2,4,65100,3.4
+625,36,Female,Marketing,Content Specialist,2021-10-24,,No,2,4,54300,5.1
+626,45,Male,HR,HR Manager,2019-09-09,,No,4,4,90100,7.2
+627,34,Female,Operations,Operations Executive,2021-04-26,,No,4,4,61000,5.6
+628,57,Female,Sales,Sales Manager,2019-02-22,,No,4,3,46000,7.8
+629,45,Female,HR,HR Manager,2023-03-09,,No,4,3,49200,3.7
+630,38,Male,Marketing,Marketing Executive,2022-02-21,2024-09-19,Yes,3,3,20900,4.8
+631,41,Male,Sales,Sales Manager,2022-11-28,,No,3,4,60300,4.0
+632,41,Male,Finance,Finance Analyst,2021-11-14,,No,3,2,53700,5.0
+633,57,Male,Marketing,Content Specialist,2021-10-24,,No,3,5,37500,5.1
+634,27,Male,Marketing,Marketing Executive,2021-04-24,,No,4,1,49600,5.6
+635,42,Male,Operations,Logistics Coordinator,2024-05-24,2026-09-23,Yes,3,4,50500,2.5
+636,23,Female,IT,Developer,2024-04-21,,No,2,3,48100,2.6
+637,29,Female,Sales,Sales Executive,2022-02-07,,No,4,5,48400,4.8
+638,48,Female,HR,HR Manager,2023-04-13,,No,2,4,64900,3.6
+639,51,Male,IT,IT Support,2025-05-06,,No,3,4,67900,1.6
+640,53,Male,Sales,Sales Executive,2022-05-16,,No,3,3,54200,4.5
+641,38,Female,Marketing,Marketing Executive,2023-06-04,2026-12-01,Yes,2,1,75100,3.5
+642,52,Female,Sales,Sales Manager,2025-09-11,,No,4,3,58200,1.2
+643,30,Female,Sales,Sales Manager,2019-10-27,,No,4,4,61400,7.1
+644,49,Male,Operations,Logistics Coordinator,2022-02-06,,No,4,4,59000,4.8
+645,39,Female,Operations,Operations Executive,2020-04-10,,No,2,1,36900,6.6
+646,46,Male,HR,HR Manager,2024-12-28,,No,3,5,60800,1.9
+647,54,Male,IT,Data Analyst,2025-01-25,,No,1,4,56600,1.8
+648,45,Female,Operations,Operations Executive,2022-12-19,,No,3,2,50200,4.0
+649,43,Male,Finance,Finance Analyst,2020-01-19,,No,3,3,47300,6.9
+650,35,Male,HR,HR Executive,2025-01-15,,No,4,3,65300,1.9
+651,57,Female,IT,IT Support,2026-03-03,,No,4,2,72700,0.7
+652,50,Female,Operations,Operations Executive,2022-02-12,,No,4,2,61000,4.8
+653,24,Female,Sales,Sales Executive,2022-09-01,,No,4,2,28900,4.3
+654,33,Male,Operations,Logistics Coordinator,2025-04-14,,No,3,2,69200,1.6
+655,59,Female,Finance,Finance Analyst,2020-10-22,,No,4,2,32300,6.1
+656,50,Female,Sales,Sales Executive,2026-04-16,,No,2,3,58100,0.6
+657,37,Female,Operations,Logistics Coordinator,2019-06-15,,No,4,5,50200,7.5
+658,46,Male,Sales,Sales Manager,2019-12-17,,No,3,4,48700,7.0
+659,34,Female,IT,Developer,2021-06-27,2024-08-20,Yes,1,2,46500,5.4
+660,49,Male,Finance,Accountant,2021-06-19,,No,4,3,69800,5.5
+661,27,Female,Sales,Sales Executive,2019-04-02,2022-04-30,Yes,4,2,57500,7.7
+662,31,Male,Operations,Logistics Coordinator,2026-01-08,,No,3,3,40800,0.9
+663,54,Female,Marketing,Content Specialist,2023-01-07,,No,4,4,44600,3.9
+664,40,Male,Sales,Sales Manager,2025-05-13,,No,4,4,65100,1.6
+665,33,Female,Sales,Sales Manager,2019-09-07,,No,2,5,52900,7.2
+666,42,Male,Sales,Sales Manager,2020-03-04,,No,4,3,58300,6.7
+667,33,Male,Finance,Finance Analyst,2024-08-14,,No,4,3,43000,2.3
+668,23,Male,Sales,Sales Manager,2023-03-06,,No,4,5,49500,3.7
+669,36,Female,IT,Data Analyst,2023-07-13,,No,2,3,34200,3.4
+670,33,Male,Operations,Operations Executive,2021-02-18,,No,3,3,52400,5.8
+671,28,Male,Operations,Logistics Coordinator,2025-05-01,,No,2,2,48500,1.6
+672,58,Male,Sales,Sales Manager,2019-05-03,2023-05-06,Yes,2,4,67200,7.6
+673,32,Female,IT,IT Support,2019-10-14,,No,2,3,53000,7.1
+674,39,Female,IT,IT Support,2025-05-31,,No,3,4,50300,1.5
+675,28,Female,IT,Data Analyst,2023-10-02,,No,1,4,55300,3.2
+676,35,Female,IT,Developer,2023-02-10,,No,3,3,57700,3.8
+677,26,Male,IT,Developer,2024-01-03,,No,2,3,67700,2.9
+678,23,Male,Marketing,Marketing Executive,2024-10-31,,No,1,3,47300,2.1
+679,31,Male,HR,HR Executive,2022-11-09,,No,4,2,43200,4.1
+680,53,Male,IT,Developer,2023-04-17,,No,3,4,73400,3.6
+681,36,Female,IT,IT Support,2022-04-30,2026-01-23,Yes,3,3,41300,4.6
+682,43,Female,Sales,Sales Manager,2019-12-20,,No,2,3,57300,7.0
+683,31,Male,Finance,Accountant,2019-10-25,2021-05-22,Yes,3,3,55600,7.1
+684,42,Female,IT,Data Analyst,2019-01-15,,No,3,2,51900,7.9
+685,42,Female,Operations,Logistics Coordinator,2021-10-14,2024-06-16,Yes,2,4,50900,5.1
+686,26,Male,Operations,Logistics Coordinator,2024-03-12,,No,1,2,39300,2.7
+687,31,Female,Sales,Sales Manager,2023-09-30,2026-07-03,Yes,1,2,60000,3.2
+688,36,Male,Sales,Sales Executive,2023-08-04,2026-10-25,Yes,2,4,58300,3.3
+689,42,Female,Marketing,Marketing Executive,2020-03-23,,No,2,3,42300,6.7
+690,31,Male,Finance,Accountant,2024-09-07,,No,3,2,43100,2.2
+691,30,Female,Sales,Sales Executive,2020-05-25,,No,4,3,47300,6.5
+692,56,Male,Finance,Accountant,2025-02-23,2025-09-14,Yes,1,3,46600,1.8
+693,46,Female,IT,Data Analyst,2025-08-26,,No,4,4,35200,1.3
+694,53,Male,Marketing,Marketing Executive,2025-01-21,,No,3,3,23500,1.9
+695,57,Male,Marketing,Content Specialist,2025-08-09,2026-12-01,Yes,1,3,83700,1.3
+696,56,Male,Operations,Operations Executive,2019-04-08,,No,4,3,48300,7.7
+697,45,Male,Marketing,Content Specialist,2023-04-04,,No,4,4,64600,3.7
+698,47,Female,Operations,Logistics Coordinator,2025-04-12,,No,1,3,40700,1.6
+699,53,Male,HR,HR Executive,2025-08-12,,No,3,2,27100,1.3
+700,54,Female,IT,Developer,2021-07-26,,No,2,3,60700,5.4
+701,29,Male,Sales,Sales Manager,2020-08-27,2023-12-21,Yes,4,3,58600,6.3
+702,39,Female,Operations,Logistics Coordinator,2020-08-02,,No,2,2,49700,6.3
+703,22,Male,Sales,Sales Manager,2020-04-14,,No,4,2,78300,6.6
+704,57,Female,Finance,Accountant,2020-08-18,,No,2,3,33900,6.3
+705,26,Male,IT,Data Analyst,2019-05-11,,No,1,5,75100,7.6
+706,52,Female,Operations,Logistics Coordinator,2024-02-16,,No,1,3,53900,2.8
+707,57,Male,IT,Data Analyst,2019-04-02,2020-10-30,Yes,3,4,45000,7.7
+708,34,Female,Sales,Sales Executive,2025-11-20,,No,2,4,43800,1.0
+709,22,Male,IT,Data Analyst,2020-06-02,,No,3,3,36000,6.5
+710,31,Male,Sales,Sales Manager,2023-12-29,2025-03-21,Yes,3,3,49700,2.9
+711,56,Female,HR,HR Manager,2019-11-18,,No,2,4,46400,7.0
+712,54,Male,Finance,Accountant,2024-02-11,,No,4,2,46400,2.8
+713,42,Female,Sales,Sales Executive,2022-07-23,,No,3,3,56200,4.4
+714,40,Female,Operations,Operations Executive,2023-12-31,,No,4,3,27200,2.9
+715,50,Male,IT,Data Analyst,2021-07-05,,No,3,3,60200,5.4
+716,30,Male,HR,HR Executive,2019-08-04,,No,2,2,56100,7.3
+717,30,Male,Operations,Logistics Coordinator,2020-04-08,,No,3,2,39800,6.7
+718,26,Male,Sales,Sales Manager,2019-01-30,,No,4,4,48800,7.8
+719,41,Male,HR,HR Manager,2021-04-15,,No,3,3,45800,5.6
+720,24,Male,Operations,Logistics Coordinator,2020-07-12,,No,4,2,75400,6.4
+721,46,Male,Sales,Sales Manager,2020-11-16,2022-05-02,Yes,4,4,48100,6.0
+722,26,Male,Marketing,Marketing Executive,2019-06-26,,No,1,3,39100,7.4
+723,34,Male,Sales,Sales Executive,2025-01-14,,No,2,3,46300,1.9
+724,31,Male,IT,Developer,2019-06-24,2022-04-16,Yes,2,2,48700,7.4
+725,26,Female,Finance,Finance Analyst,2022-08-29,,No,3,3,58500,4.3
+726,48,Female,Sales,Sales Manager,2020-01-18,,No,3,3,58600,6.9
+727,34,Male,HR,HR Manager,2024-04-28,,No,4,5,60400,2.6
+728,44,Male,Finance,Accountant,2023-01-21,,No,4,2,70300,3.9
+729,47,Female,Finance,Accountant,2025-02-10,,No,2,5,66100,1.8
+730,29,Male,Sales,Sales Manager,2019-03-01,,No,4,5,63100,7.8
+731,44,Male,IT,IT Support,2021-09-25,,No,4,3,35700,5.2
+732,49,Female,Operations,Logistics Coordinator,2022-07-14,,No,2,4,62300,4.4
+733,37,Male,HR,HR Manager,2024-10-03,,No,2,4,56100,2.2
+734,47,Female,Marketing,Marketing Executive,2023-02-28,,No,2,3,71800,3.8
+735,46,Female,Sales,Sales Executive,2026-01-14,,No,4,3,47400,0.9
+736,42,Female,IT,Developer,2022-10-25,2024-11-17,Yes,4,3,59700,4.1
+737,59,Female,IT,Developer,2020-11-02,,No,4,4,65800,6.1
+738,41,Female,Finance,Accountant,2024-04-06,,No,3,3,46300,2.7
+739,30,Female,Marketing,Marketing Executive,2019-09-18,,No,3,2,50500,7.2
+740,35,Female,Marketing,Content Specialist,2019-03-19,,No,4,3,56600,7.7
+741,27,Female,Marketing,Marketing Executive,2025-12-24,,No,2,5,54800,0.9
+742,58,Male,Operations,Operations Executive,2022-04-13,,No,1,3,62400,4.6
+743,52,Male,Operations,Operations Executive,2024-05-26,2026-12-01,Yes,3,4,63000,2.5
+744,57,Male,HR,HR Executive,2025-04-04,,No,4,3,38000,1.7
+745,45,Male,Operations,Operations Executive,2025-05-18,,No,3,4,43300,1.5
+746,26,Male,IT,IT Support,2025-06-21,2026-12-01,Yes,1,3,49500,1.4
+747,24,Male,HR,HR Executive,2020-02-22,,No,3,2,52200,6.8
+748,41,Female,Sales,Sales Manager,2023-12-27,,No,4,3,79100,2.9
+749,39,Female,Marketing,Marketing Executive,2021-04-29,,No,1,4,73500,5.6
+750,40,Female,Finance,Finance Analyst,2019-02-10,,No,4,3,55600,7.8
+751,32,Male,Sales,Sales Manager,2025-08-08,,No,1,3,60900,1.3
+752,34,Male,Finance,Accountant,2019-05-10,,No,4,3,59800,7.6
+753,55,Female,Sales,Sales Executive,2024-08-09,,No,4,4,60000,2.3
+754,33,Male,IT,Developer,2023-04-04,,No,4,1,37600,3.7
+755,42,Male,Finance,Finance Analyst,2024-10-10,,No,4,2,40600,2.1
+756,41,Female,Finance,Accountant,2023-11-16,,No,3,3,34900,3.0
+757,41,Male,Sales,Sales Manager,2022-02-22,,No,3,3,48900,4.8
+758,41,Male,Sales,Sales Manager,2025-05-21,2026-02-23,Yes,2,3,59000,1.5
+759,52,Female,Finance,Accountant,2023-12-16,,No,4,4,65200,3.0
+760,24,Male,Operations,Operations Executive,2025-06-29,,No,2,4,75200,1.4
+761,44,Male,Marketing,Marketing Executive,2021-09-22,,No,1,2,34900,5.2
+762,38,Male,IT,IT Support,2026-02-14,2026-12-01,Yes,2,3,43700,0.8
+763,28,Male,Finance,Finance Analyst,2024-09-23,,No,3,4,71600,2.2
+764,41,Female,Marketing,Content Specialist,2024-09-27,,No,4,4,56600,2.2
+765,53,Female,Operations,Logistics Coordinator,2023-12-23,,No,4,4,46400,2.9
+766,57,Male,IT,Data Analyst,2024-11-19,2026-01-27,Yes,2,4,59000,2.0
+767,56,Female,Operations,Operations Executive,2022-12-03,,No,2,4,55400,4.0
+768,39,Male,HR,HR Manager,2025-10-16,,No,3,1,46400,1.1
+769,35,Female,Sales,Sales Executive,2025-08-12,,No,3,2,54100,1.3
+770,39,Male,HR,HR Executive,2022-09-10,,No,1,4,54500,4.2
+771,53,Female,Marketing,Marketing Executive,2019-03-07,,No,2,4,63100,7.7
+772,33,Female,Operations,Logistics Coordinator,2026-05-19,,No,1,2,43600,0.5
+773,29,Male,IT,IT Support,2021-02-26,,No,4,3,38300,5.8
+774,37,Male,Marketing,Content Specialist,2025-02-08,,No,2,3,42200,1.8
+775,51,Male,Sales,Sales Executive,2020-11-28,2021-08-20,Yes,2,4,44800,6.0
+776,37,Male,IT,Developer,2021-10-30,,No,4,4,60500,5.1
+777,39,Male,IT,Developer,2023-08-19,2025-05-27,Yes,1,4,60900,3.3
+778,26,Male,IT,Data Analyst,2020-04-12,,No,3,5,66900,6.6
+779,53,Female,Sales,Sales Manager,2020-04-09,,No,4,3,50600,6.6
+780,36,Male,Finance,Accountant,2019-11-05,,No,3,5,43200,7.1
+781,56,Female,Marketing,Content Specialist,2020-03-13,,No,3,4,62300,6.7
+782,43,Male,Finance,Accountant,2019-02-22,,No,3,4,60100,7.8
+783,33,Female,Marketing,Content Specialist,2020-10-16,2022-06-29,Yes,3,2,48000,6.1
+784,22,Female,IT,Data Analyst,2025-05-11,,No,3,3,36600,1.6
+785,29,Male,Operations,Operations Executive,2025-02-15,,No,2,3,70100,1.8
+786,42,Male,Finance,Finance Analyst,2019-06-27,,No,1,4,53600,7.4
+787,43,Female,Operations,Operations Executive,2020-02-26,,No,3,3,38100,6.8
+788,35,Male,IT,IT Support,2020-04-16,,No,4,2,27600,6.6
+789,30,Female,Marketing,Content Specialist,2023-02-03,,No,4,5,61000,3.8
+790,41,Female,Sales,Sales Manager,2020-04-25,,No,4,3,40400,6.6
+791,37,Female,Sales,Sales Manager,2019-01-08,,No,3,3,51700,7.9
+792,39,Male,Operations,Logistics Coordinator,2019-02-13,,No,4,3,67400,7.8
+793,39,Female,IT,Developer,2021-11-19,,No,4,3,50800,5.0
+794,45,Female,Sales,Sales Executive,2020-10-01,,No,3,3,49700,6.2
+795,43,Female,Finance,Finance Analyst,2022-08-20,,No,3,3,30800,4.3
+796,27,Male,Operations,Operations Executive,2026-03-19,,No,3,4,64800,0.7
+797,59,Female,Marketing,Marketing Executive,2021-01-25,,No,3,5,67800,5.9
+798,57,Female,Operations,Logistics Coordinator,2023-12-22,,No,4,3,61200,2.9
+799,22,Male,Operations,Operations Executive,2022-06-28,,No,1,3,40200,4.4
+800,34,Male,IT,Data Analyst,2023-06-24,,No,4,2,54800,3.4
+801,25,Female,Sales,Sales Executive,2020-07-05,,No,4,4,45200,6.4
+802,51,Male,Sales,Sales Executive,2019-09-12,,No,2,4,43300,7.2
+803,44,Female,HR,HR Manager,2024-05-14,,No,2,4,45500,2.6
+804,34,Male,Finance,Accountant,2024-08-29,,No,1,5,45100,2.3
+805,36,Female,Operations,Logistics Coordinator,2023-07-09,,No,4,4,66800,3.4
+806,47,Female,Sales,Sales Manager,2020-07-30,,No,3,4,53600,6.3
+807,22,Female,Operations,Operations Executive,2024-03-01,,No,4,1,57200,2.8
+808,32,Female,Marketing,Content Specialist,2025-12-01,,No,2,3,76400,1.0
+809,30,Female,Marketing,Marketing Executive,2025-11-12,,No,3,5,68300,1.1
+810,25,Male,Sales,Sales Executive,2020-08-18,,No,4,2,57500,6.3
+811,40,Female,Sales,Sales Manager,2026-04-11,,No,3,5,43000,0.6
+812,26,Male,Marketing,Content Specialist,2023-05-08,,No,3,3,35600,3.6
+813,51,Female,Finance,Accountant,2020-07-27,2023-05-04,Yes,1,3,29500,6.4
+814,23,Male,IT,IT Support,2020-06-02,,No,1,4,47200,6.5
+815,22,Male,IT,Developer,2020-01-18,,No,4,2,42000,6.9
+816,33,Female,Sales,Sales Manager,2025-03-09,,No,3,4,50100,1.7
+817,40,Male,Operations,Operations Executive,2025-02-03,,No,2,3,45800,1.8
+818,23,Female,Operations,Operations Executive,2025-01-11,,No,4,2,70900,1.9
+819,51,Male,Operations,Operations Executive,2023-11-28,,No,3,3,63000,3.0
+820,27,Male,Operations,Operations Executive,2020-08-14,,No,2,2,63600,6.3
+821,28,Female,IT,Data Analyst,2020-06-06,,No,4,4,39300,6.5
+822,36,Male,Operations,Operations Executive,2022-07-25,,No,3,4,55700,4.4
+823,36,Male,Sales,Sales Executive,2020-01-21,,No,1,4,31300,6.9
+824,55,Male,Marketing,Marketing Executive,2023-02-25,,No,4,2,58000,3.8
+825,33,Male,Sales,Sales Manager,2025-12-13,,No,2,3,69000,1.0
+826,40,Male,IT,Data Analyst,2020-07-17,,No,4,4,44800,6.4
+827,33,Male,Operations,Logistics Coordinator,2021-08-12,,No,4,4,60600,5.3
+828,38,Female,IT,IT Support,2024-03-01,,No,4,4,67700,2.8
+829,28,Male,Operations,Operations Executive,2022-04-07,2024-10-12,Yes,3,3,49600,4.7
+830,39,Male,Finance,Accountant,2019-02-09,2023-02-15,Yes,2,2,43500,7.8
+831,29,Male,HR,HR Executive,2024-12-05,,No,4,3,36600,2.0
+832,30,Female,HR,HR Manager,2024-06-30,,No,3,2,45600,2.4
+833,36,Female,Sales,Sales Executive,2019-09-07,2022-04-22,Yes,1,4,55800,7.2
+834,45,Female,Finance,Accountant,2021-11-10,,No,1,1,59200,5.1
+835,42,Female,Operations,Logistics Coordinator,2021-11-22,,No,3,3,63900,5.0
+836,22,Male,Sales,Sales Executive,2023-09-07,,No,3,4,46500,3.2
+837,25,Male,IT,Data Analyst,2025-07-29,,No,4,4,54600,1.3
+838,57,Female,Operations,Logistics Coordinator,2019-08-09,,No,3,5,72500,7.3
+839,38,Female,IT,Data Analyst,2021-09-22,,No,2,4,51200,5.2
+840,35,Female,Operations,Logistics Coordinator,2022-08-29,2025-03-02,Yes,3,3,50100,4.3
+841,25,Female,Operations,Logistics Coordinator,2026-05-18,,No,3,3,53700,0.5
+842,26,Male,IT,Developer,2021-12-24,,No,2,1,54600,4.9
+843,50,Male,Finance,Accountant,2023-07-12,,No,3,2,38100,3.4
+844,46,Female,Sales,Sales Executive,2026-05-16,2026-12-01,Yes,2,3,71700,0.5
+845,43,Male,IT,Developer,2021-11-02,,No,3,3,54900,5.1
+846,27,Female,Marketing,Content Specialist,2021-09-26,,No,3,5,80900,5.2
+847,47,Female,Sales,Sales Executive,2024-12-20,,No,3,4,42500,1.9
+848,29,Male,Sales,Sales Manager,2019-12-20,,No,2,3,44600,7.0
+849,49,Female,Sales,Sales Manager,2022-09-01,2023-05-10,Yes,2,4,57700,4.3
+850,37,Female,Sales,Sales Executive,2022-07-16,2024-01-06,Yes,3,2,41600,4.4
+851,51,Male,Sales,Sales Executive,2023-07-31,2025-08-19,Yes,1,3,48700,3.3
+852,55,Male,Operations,Logistics Coordinator,2023-02-28,,No,4,5,46900,3.8
+853,46,Male,IT,Data Analyst,2019-12-31,,No,4,2,49100,6.9
+854,42,Male,IT,Data Analyst,2024-09-01,,No,3,3,50700,2.2
+855,43,Female,HR,HR Manager,2020-10-01,,No,3,2,55300,6.2
+856,47,Female,HR,HR Executive,2023-12-19,,No,4,4,77700,3.0
+857,46,Female,Finance,Accountant,2020-09-13,,No,4,4,55900,6.2
+858,50,Female,Marketing,Content Specialist,2024-05-17,,No,4,5,86800,2.5
+859,22,Male,Sales,Sales Executive,2025-01-16,,No,4,2,51000,1.9
+860,34,Male,IT,Data Analyst,2021-12-24,,No,3,3,57700,4.9
+861,23,Female,Finance,Finance Analyst,2024-02-13,,No,4,3,56400,2.8
+862,54,Male,Operations,Operations Executive,2019-03-28,,No,4,3,62200,7.7
+863,43,Female,HR,HR Manager,2023-05-20,,No,3,4,45000,3.5
+864,32,Female,IT,Data Analyst,2026-06-22,,No,3,3,45700,0.4
+865,51,Female,Finance,Finance Analyst,2026-05-02,2026-12-01,Yes,2,3,41500,0.6
+866,40,Female,Sales,Sales Executive,2022-03-08,,No,3,3,65900,4.7
+867,55,Male,Finance,Finance Analyst,2024-03-02,,No,3,2,34400,2.8
+868,30,Male,Operations,Operations Executive,2021-06-25,2022-09-10,Yes,2,4,63000,5.4
+869,58,Female,HR,HR Manager,2019-07-29,2020-05-30,Yes,3,5,65900,7.3
+870,36,Female,IT,Developer,2019-07-24,,No,3,2,25000,7.4
+871,23,Female,Sales,Sales Manager,2022-03-11,,No,1,4,48100,4.7
+872,41,Female,IT,Developer,2025-01-30,,No,3,5,41100,1.8
+873,47,Male,Operations,Logistics Coordinator,2023-12-15,,No,3,3,54000,3.0
+874,34,Female,IT,Developer,2024-08-14,2026-12-01,Yes,3,2,45200,2.3
+875,34,Female,Sales,Sales Executive,2021-02-16,,No,2,1,45300,5.8
+876,52,Male,HR,HR Manager,2019-10-16,,No,2,4,37800,7.1
+877,30,Female,Finance,Accountant,2022-03-22,,No,2,3,52300,4.7
+878,26,Female,Operations,Operations Executive,2021-05-03,2024-12-30,Yes,1,4,34700,5.6
+879,36,Male,IT,IT Support,2021-07-30,,No,3,4,61000,5.3
+880,38,Female,IT,Data Analyst,2019-08-21,,No,3,3,51500,7.3
+881,53,Male,Operations,Logistics Coordinator,2021-10-19,,No,4,5,55500,5.1
+882,42,Female,Sales,Sales Manager,2021-06-18,,No,3,5,53100,5.5
+883,36,Male,Operations,Logistics Coordinator,2025-07-13,,No,2,3,55900,1.4
+884,51,Female,IT,IT Support,2020-08-28,,No,1,4,66100,6.3
+885,52,Female,IT,Developer,2025-05-03,,No,3,4,55300,1.6
+886,39,Male,Marketing,Content Specialist,2019-02-16,,No,1,3,53100,7.8
+887,54,Male,HR,HR Manager,2025-12-26,,No,3,5,42000,0.9
+888,47,Male,Sales,Sales Manager,2021-05-07,,No,4,3,41600,5.6
+889,59,Female,HR,HR Manager,2023-06-28,,No,3,4,42600,3.4
+890,52,Female,Marketing,Marketing Executive,2022-07-11,,No,4,4,55600,4.4
+891,48,Female,Sales,Sales Executive,2025-12-27,,No,4,3,57000,0.9
+892,29,Female,IT,Developer,2025-08-21,2026-12-01,Yes,2,3,49400,1.3
+893,32,Female,Sales,Sales Executive,2023-10-05,,No,4,2,46200,3.2
+894,53,Female,IT,Developer,2019-09-30,,No,4,1,49900,7.2
+895,31,Female,Sales,Sales Manager,2021-04-24,,No,3,3,52700,5.6
+896,35,Male,Marketing,Content Specialist,2020-04-26,,No,2,3,65400,6.6
+897,24,Female,Operations,Logistics Coordinator,2019-01-14,2022-03-24,Yes,2,2,47000,7.9
+898,34,Female,HR,HR Manager,2023-06-28,,No,2,4,49400,3.4
+899,43,Male,IT,Data Analyst,2021-09-09,,No,1,4,53000,5.2
+900,40,Male,Finance,Finance Analyst,2021-05-27,,No,2,4,48800,5.5
+901,54,Female,Marketing,Marketing Executive,2024-05-18,,No,3,3,44600,2.5
+902,34,Male,Sales,Sales Manager,2022-06-18,,No,3,3,53900,4.5
+903,31,Female,Marketing,Marketing Executive,2023-06-15,,No,3,4,50300,3.5
+904,31,Female,Operations,Operations Executive,2022-12-20,,No,3,5,63300,4.0
+905,35,Male,Marketing,Content Specialist,2023-08-23,,No,4,4,39700,3.3
+906,43,Female,IT,IT Support,2023-02-25,2023-08-24,Yes,2,1,42800,3.8
+907,47,Male,Operations,Operations Executive,2026-01-07,,No,2,2,43100,0.9
+908,34,Female,IT,IT Support,2025-09-10,,No,2,2,44000,1.2
+909,28,Female,Sales,Sales Executive,2022-05-08,,No,3,4,58500,4.6
+910,59,Female,HR,HR Manager,2024-08-24,,No,4,3,39600,2.3
+911,44,Female,Finance,Finance Analyst,2023-09-08,2026-11-07,Yes,1,2,51700,3.2
+912,53,Female,Finance,Finance Analyst,2020-05-21,,No,3,4,35300,6.5
+913,37,Female,Operations,Logistics Coordinator,2023-05-27,,No,3,5,56300,3.5
+914,49,Female,Marketing,Marketing Executive,2023-01-13,,No,2,3,71800,3.9
+915,43,Male,Sales,Sales Executive,2025-11-26,,No,1,2,62800,1.0
+916,47,Female,IT,Data Analyst,2020-06-09,,No,4,5,56900,6.5
+917,44,Female,Marketing,Marketing Executive,2024-12-16,,No,4,3,35800,2.0
+918,50,Female,IT,Developer,2025-07-24,,No,1,3,40800,1.4
+919,45,Female,Sales,Sales Manager,2021-01-25,,No,4,2,64700,5.9
+920,27,Male,Operations,Operations Executive,2022-05-09,2026-02-07,Yes,4,3,59600,4.6
+921,50,Female,IT,IT Support,2022-01-14,,No,3,5,48300,4.9
+922,36,Male,HR,HR Executive,2024-08-20,,No,4,2,35500,2.3
+923,47,Male,IT,Data Analyst,2019-01-28,,No,3,3,56700,7.8
+924,58,Male,HR,HR Manager,2025-06-27,,No,3,5,46800,1.4
+925,25,Male,HR,HR Executive,2019-04-24,,No,4,5,28700,7.6
+926,31,Female,Finance,Finance Analyst,2024-04-08,,No,2,4,71400,2.6
+927,59,Female,Marketing,Marketing Executive,2025-01-21,2026-12-01,Yes,2,3,21300,1.9
+928,51,Female,IT,Developer,2019-10-15,,No,2,3,51000,7.1
+929,46,Female,Sales,Sales Manager,2024-04-07,,No,4,3,37900,2.7
+930,41,Male,IT,IT Support,2024-12-27,,No,4,4,76700,1.9
+931,50,Male,IT,Developer,2024-12-02,,No,2,3,54800,2.0
+932,54,Male,IT,Developer,2019-03-06,,No,2,3,53000,7.7
+933,46,Male,Sales,Sales Executive,2024-09-20,,No,4,3,65800,2.2
+934,43,Male,Marketing,Content Specialist,2020-01-20,,No,4,3,51400,6.9
+935,53,Male,Sales,Sales Manager,2024-02-21,,No,1,4,54800,2.8
+936,36,Male,Sales,Sales Manager,2019-07-22,2020-04-07,Yes,3,5,70500,7.4
+937,23,Male,Marketing,Marketing Executive,2024-05-21,,No,3,5,41400,2.5
+938,34,Female,Marketing,Marketing Executive,2023-10-09,,No,2,3,60000,3.1
+939,58,Female,Sales,Sales Executive,2024-11-26,,No,1,3,70100,2.0
+940,55,Female,Sales,Sales Manager,2020-01-27,,No,2,4,58200,6.8
+941,37,Male,Finance,Finance Analyst,2019-08-11,2022-10-28,Yes,1,3,51300,7.3
+942,51,Male,Operations,Operations Executive,2023-06-03,2025-06-10,Yes,2,2,43500,3.5
+943,47,Female,HR,HR Executive,2026-05-07,2026-12-01,Yes,3,3,57800,0.6
+944,42,Female,IT,Data Analyst,2019-11-30,,No,4,3,57500,7.0
+945,31,Female,HR,HR Manager,2024-08-13,,No,3,2,62000,2.3
+946,48,Female,Marketing,Content Specialist,2023-04-20,2026-12-01,Yes,2,4,46800,3.6
+947,51,Female,IT,IT Support,2020-09-22,,No,3,3,49500,6.2
+948,26,Female,IT,Data Analyst,2026-02-05,2026-12-01,Yes,1,3,36500,0.8
+949,42,Male,Finance,Finance Analyst,2025-10-12,,No,1,4,50400,1.1
+950,22,Female,IT,Data Analyst,2026-03-26,,No,2,3,58000,0.7
+951,53,Male,Sales,Sales Manager,2022-03-23,,No,3,3,54400,4.7
+952,36,Female,IT,Developer,2023-05-07,2024-03-25,Yes,2,5,48000,3.6
+953,32,Male,Operations,Logistics Coordinator,2021-05-24,,No,4,3,61200,5.5
+954,46,Male,Operations,Operations Executive,2021-08-05,,No,4,4,65300,5.3
+955,49,Female,IT,Developer,2026-01-20,,No,2,2,66700,0.9
+956,49,Female,Finance,Accountant,2024-09-02,,No,1,3,48500,2.2
+957,32,Male,Sales,Sales Executive,2022-08-14,,No,2,3,62500,4.3
+958,29,Male,IT,Developer,2025-06-23,2026-12-01,Yes,2,4,45500,1.4
+959,32,Female,Operations,Logistics Coordinator,2019-04-23,,No,3,1,35200,7.6
+960,29,Male,Sales,Sales Executive,2021-03-17,,No,3,5,42000,5.7
+961,58,Male,Operations,Logistics Coordinator,2025-09-25,,No,4,4,65400,1.2
+962,29,Male,Operations,Operations Executive,2026-06-02,,No,1,4,62300,0.5
+963,42,Male,Marketing,Content Specialist,2022-12-02,2025-01-07,Yes,2,4,58700,4.0
+964,40,Female,IT,Data Analyst,2021-05-31,2023-11-30,Yes,1,5,66400,5.5
+965,43,Female,Sales,Sales Executive,2020-05-16,,No,3,2,66700,6.5
+966,32,Female,HR,HR Executive,2020-08-27,,No,4,5,57600,6.3
+967,22,Female,Marketing,Marketing Executive,2021-08-10,,No,4,2,38600,5.3
+968,36,Female,IT,IT Support,2019-10-20,,No,3,2,39800,7.1
+969,22,Female,Operations,Logistics Coordinator,2019-03-26,,No,2,2,62300,7.7
+970,30,Male,Sales,Sales Executive,2021-10-30,2025-05-13,Yes,4,3,55800,5.1
+971,51,Female,Operations,Operations Executive,2025-12-27,,No,1,4,62900,0.9
+972,45,Male,Operations,Operations Executive,2026-03-03,,No,3,4,72800,0.7
+973,43,Male,Marketing,Content Specialist,2021-06-20,,No,3,4,32100,5.5
+974,24,Female,Sales,Sales Executive,2024-04-20,2026-12-01,Yes,1,4,55800,2.6
+975,50,Female,Sales,Sales Manager,2024-06-06,,No,2,5,49800,2.5
+976,50,Female,Sales,Sales Manager,2023-11-21,2026-12-01,Yes,2,3,46600,3.0
+977,40,Female,Sales,Sales Executive,2024-01-14,,No,3,4,54200,2.9
+978,53,Female,Marketing,Content Specialist,2024-09-02,,No,3,3,60600,2.2
+979,51,Female,IT,Developer,2019-04-05,,No,2,3,57600,7.7
+980,40,Male,Marketing,Marketing Executive,2020-01-31,,No,4,3,29000,6.8
+981,28,Male,HR,HR Executive,2019-09-19,,No,3,4,46500,7.2
+982,29,Male,IT,Developer,2025-05-18,,No,2,3,66000,1.5
+983,46,Male,Operations,Operations Executive,2023-05-29,2026-08-20,Yes,2,3,32800,3.5
+984,33,Male,Operations,Operations Executive,2019-08-27,,No,3,1,56100,7.3
+985,41,Female,Sales,Sales Manager,2024-08-09,,No,4,4,57000,2.3
+986,23,Male,Marketing,Marketing Executive,2024-03-29,,No,3,4,56600,2.7
+987,55,Female,Finance,Finance Analyst,2022-05-08,,No,4,4,52400,4.6
+988,38,Female,Sales,Sales Manager,2025-09-12,,No,1,3,50100,1.2
+989,44,Female,Finance,Accountant,2025-06-23,2026-12-01,Yes,1,4,57300,1.4
+990,26,Female,HR,HR Executive,2020-06-03,,No,3,3,46400,6.5
+991,32,Female,IT,IT Support,2021-10-26,,No,4,4,23700,5.1
+992,48,Male,Operations,Logistics Coordinator,2023-11-20,,No,4,4,66700,3.0
+993,26,Female,Marketing,Marketing Executive,2019-06-10,,No,3,5,29700,7.5
+994,49,Male,Sales,Sales Executive,2019-09-24,,No,1,3,60800,7.2
+995,29,Female,Marketing,Content Specialist,2022-07-17,,No,1,5,53900,4.4
+996,37,Male,Sales,Sales Manager,2024-03-14,,No,4,3,62100,2.7
+997,48,Female,Operations,Operations Executive,2020-01-07,,No,2,4,50100,6.9
+998,43,Female,Finance,Accountant,2019-10-26,,No,3,2,51500,7.1
+999,36,Female,Finance,Accountant,2024-03-18,,No,3,5,63600,2.7
+1000,33,Male,Sales,Sales Manager,2021-03-27,,No,1,5,60200,5.7

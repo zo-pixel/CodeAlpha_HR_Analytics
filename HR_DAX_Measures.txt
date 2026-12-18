@@ -1,0 +1,11 @@
+// Table names: HR_Employee_Data (HR), Monthly_Hires (Hires)
+Total Employees = COUNTROWS(HR_Employee_Data)
+Attrition Count = CALCULATE(COUNTROWS(HR_Employee_Data), HR_Employee_Data[Attrition]="Yes")
+Turnover Rate = DIVIDE([Attrition Count],[Total Employees])
+Avg Satisfaction = AVERAGE(HR_Employee_Data[JobSatisfaction])
+Avg Performance = AVERAGE(HR_Employee_Data[PerformanceRating])
+Avg Monthly Income = AVERAGE(HR_Employee_Data[MonthlyIncome])
+Total Hires = SUM(Monthly_Hires[Hires])
+Avg Tenure (Yrs) = AVERAGE(HR_Employee_Data[YearsAtCompany])
+// Calculated column for Age Group (HR_Employee_Data):
+Age Group = SWITCH(TRUE(), HR_Employee_Data[Age]<30,"<30", HR_Employee_Data[Age]<40,"30-39", HR_Employee_Data[Age]<50,"40-49","50+")
